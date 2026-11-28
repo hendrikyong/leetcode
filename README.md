@@ -7,7 +7,7 @@ Tracking my algorithm and data structure practice across National Service (NS)â€
 | Metric | Current |
 | :--- | :---: |
 | **Total Solved** | 16 |
-| **Easy** | 1 |
+| **Easy** | 9 |
 | **Medium** | 6 |
 | **Hard** | 1 |
 
