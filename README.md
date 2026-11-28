@@ -6,9 +6,9 @@ Tracking my algorithm and data structure practice across National Service (NS)â€
 
 | Metric | Current |
 | :--- | :---: |
-| **Total Solved** | 9 |
-| **Easy** | 5 |
-| **Medium** | 3 |
+| **Total Solved** | 15 |
+| **Easy** | 8 |
+| **Medium** | 6 |
 | **Hard** | 1 |
 
 ## Topic Tracker
