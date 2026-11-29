@@ -11,15 +11,15 @@ Tracking my algorithm and data structure practice across National Service (NS)â€
 | **Easy** | 6 |
 | **Medium** | 8 |
 | **Hard** | 2 |
-| **Database Easy** | 4 |
-| **Database Medium** | 0 |
-| **Database Hard** | 0 |
-<!-- solution-counts-end -->
+| **Database** | 4 |
 
 ```mermaid
-pie title Project Time Breakdown
-    "Coding" : 60
-    "Testing" : 25
-    "Documentation" : 15
+pie title Solved Problems by Category
+    "Easy" : 6
+    "Medium" : 8
+    "Hard" : 2
+    "Database" : 4
 ```
+<!-- solution-counts-end -->
+
 
