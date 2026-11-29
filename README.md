@@ -13,7 +13,7 @@ Tracking my algorithm and data structure practice across National Service (NS)â€
 | **Hard** | 2 |
 | **Database** | 4 |
 
-<img src="progress_pie.png" alt="Solved Problems by Category" width="500">
+![Solved Problems by Category](progress_pie.png)
 <!-- solution-counts-end -->
 
 
