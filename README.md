@@ -4,33 +4,22 @@ Tracking my algorithm and data structure practice across National Service (NS)�
 
 ## Overall Progress
 
+<!-- solution-counts-start -->
 | Metric | Current |
 | :--- | :---: |
-| **Total Solved** | 16 |
-| **Easy** | 9 |
-| **Medium** | 6 |
-| **Hard** | 1 |
+| **Total Solved** | 20 |
+| **Easy** | 6 |
+| **Medium** | 8 |
+| **Hard** | 2 |
+| **Database Easy** | 4 |
+| **Database Medium** | 0 |
+| **Database Hard** | 0 |
+<!-- solution-counts-end -->
 
-## Topic Tracker
+```mermaid
+pie title Project Time Breakdown
+    "Coding" : 60
+    "Testing" : 25
+    "Documentation" : 15
+```
 
-| Topic / Pattern | Solved | Key Takeaways / Weak Spots |
-| :--- | :---: | :--- |
-| Arrays & Hashing | 0 | |
-| Two Pointers | 0 | |
-| Sliding Window | 0 | |
-| Stack | 0 | |
-| Binary Search | 0 | |
-| Linked List | 0 | |
-| Trees & Graphs | 0 | |
-| Dynamic Programming | 0 | |
-| Greedy & Backtracking | 0 | |
-
-## Repo Structure
-
-```text
-.
-├── README.md
-├── easy/
-├── medium/
-├── hard/
-└── notes/
