@@ -7,9 +7,9 @@ Tracking my algorithm and data structure practice across National Service (NS)â€
 <!-- solution-counts-start -->
 | Metric | Current |
 | :--- | :---: |
-| **Total Solved** | 20 |
+| **Total Solved** | 21 |
 | **Easy** | 6 |
-| **Medium** | 8 |
+| **Medium** | 9 |
 | **Hard** | 2 |
 | **Database** | 4 |
 
