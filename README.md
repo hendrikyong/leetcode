@@ -13,13 +13,7 @@ Tracking my algorithm and data structure practice across National Service (NS)â€
 | **Hard** | 2 |
 | **Database** | 4 |
 
-```mermaid
-pie title Solved Problems by Category
-    "Easy" : 6
-    "Medium" : 8
-    "Hard" : 2
-    "Database" : 4
-```
+![Solved Problems by Category](progress_pie.png)
 <!-- solution-counts-end -->
 
 
