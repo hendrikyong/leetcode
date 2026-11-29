@@ -43,7 +43,7 @@ values = [
 ]
 colors = ["#38BDF8", "#6366F1", "#F59E0B", "#14B8A6"]
 
-fig, ax = plt.subplots(figsize=(2, 1), facecolor="white")
+fig, ax = plt.subplots(figsize=(4, 3), facecolor="white")
 ax.pie(
     values,
     labels=labels,
