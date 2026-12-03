@@ -5,8 +5,6 @@ A working record of my algorithms, data structures, and SQL practice. I use this
 ## Overall Progress
 
 <!-- solution-counts-start -->
-![Solved Problems by Category](progress_pie.png)
-
 | Metric | Current |
 | :--- | :---: |
 | **Total Solved** | 21 |
@@ -14,6 +12,8 @@ A working record of my algorithms, data structures, and SQL practice. I use this
 | **Medium** | 9 |
 | **Hard** | 2 |
 | **Database** | 4 |
+
+![Solved Problems by Category](progress_pie.png)
 <!-- solution-counts-end -->
 
 ## What’s in this repository
