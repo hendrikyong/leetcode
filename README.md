@@ -7,9 +7,9 @@ A working record of my algorithms, data structures, and SQL practice. I use this
 <!-- solution-counts-start -->
 | Metric | Current |
 | :--- | :---: |
-| **Total Solved** | 22 |
-| **Easy** | 6 |
-| **Medium** | 10 |
+| **Total Solved** | 24 |
+| **Easy** | 7 |
+| **Medium** | 11 |
 | **Hard** | 2 |
 | **Database** | 4 |
 
